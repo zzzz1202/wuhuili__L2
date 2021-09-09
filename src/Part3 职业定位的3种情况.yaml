@@ -1,16 +1,16 @@
 $schema: Dialog
 
 对话:
-  标题: Part3 如何筛选高薪行业
+  标题: Part3 职业定位的3种情况
   大纲列表:
-    - 标题: Part3 如何筛选高薪行业
+    - 标题: Part3 职业定位的3种情况
       等级: 1
-    - 标题: 3.1 如何筛选高薪行业
+    - 标题: 3.1 确定岗位，但不确定行业
       等级: 2
-    - 标题: 3.2 如何了解行业信息
+    - 标题: 3.2 确定行业，但不确定岗位
       等级: 2
-    - 标题: 总结
-      等级: 1
+    - 标题: 3.3 行业和岗位都不确定
+      等级: 2
       
       
   人物列表:
@@ -26,23 +26,23 @@ $schema: Dialog
   内容:
 
     - 大纲:
-        标题: Part3 如何筛选高薪行业
+        标题: Part3 职业定位的3种情况
         等级: 1
       
         
 
     - 图片:
-        地址: https://static.cleword.cn/uploads/89ffb262/5lAVj4nWada5X9CKun4dO.JPG
+        地址: https://static.cleword.cn/uploads/89ffb262/DGx8T-osUTm0ydjv8HzqM.JPG
 
 
 
     - 发言:
         谁: 小哈哥
         说:
-        - 这一小节，我们接着学习职业定位的第二个要素：行业。
+        - 学完了前面的内容后，现在请你评估一下，你在职业定位上属于哪种情况？
 
-    - 图片:
-        地址: https://static.cleword.cn/uploads/89ffb262/Kr6mnqbfTcRo-I01j0rXb.png
+
+
 
     - 发言:
         谁: 小哈哥
