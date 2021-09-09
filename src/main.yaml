@@ -29,7 +29,15 @@ $schema: Dialog
         谁: 小哈哥
         说:
         - 欢迎回来！我是你的职业规划师：小哈哥。
-        - 本节课，我们将从职业规划的起点：**职业定位**出发，帮助你解决以下这2个核心问题👇
+        - 上节课，我们学习了职业定位的前2大要素：自身和定位。本节课，我们继续学习职业定位的最后一个要素：**岗位**。
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/89ffb262/hF8UFIPT4tCy3Q1zyFasG.JPG
+
+    - 发言:
+        谁: 小哈哥
+        说:          
+        - 这节课，我们主要解决以下这2个核心问题：👇
 
     - 大纲:
         标题: 学习目标
@@ -38,16 +46,16 @@ $schema: Dialog
     - 图片:
         地址: https://res.pandateacher.com/Y4YAETK61631157695266.jpeg    
     - 图片:
-        地址: https://static.cleword.cn/uploads/89ffb262/xHjOFD7g8mGJn4plZU6Gw.png
+        地址: https://static.cleword.cn/uploads/89ffb262/jbhZD32q2pwtP1dvAQL9D.JPG
 
        
     - 问卷:
         类型: 多选
-        标题: 请你初步评估一下，你觉得自己在职业定位上的问题出在哪里呢？
+        标题: 请你初步评估一下，你在职业定位上属于哪种情况呢？
         选项:
-        - A. 不知道自己喜欢做什么
-        - B. 不知道自己适合什么行业
-        - C. 不知道自己适合什么岗位
+        - A. 确定岗位但不确定行业
+        - B. 确定行业但不确定岗位
+        - C. 行业和岗位都不确定
         - D. 我也不太清楚
 
     - 发言:
