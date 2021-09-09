@@ -92,6 +92,42 @@ $schema: Slideshow
             对齐: 居中
         - 换行:
 
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/4xZad4iW_Cbo-BVF3-QT0.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/oSPw7Bk8AWPB9GDKAXDhY.JPG
+            尺寸: 7
+            对齐: 居中
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/ln4zlkzWE7LJ42zWwTmDE.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/KfhNX9czpTxyvAxz8a6bZ.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/Eohp6odLfw_Y4ZTdcmT1z.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
 
     - 故事:
         - 布局:
