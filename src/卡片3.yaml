@@ -1,7 +1,7 @@
 $schema: Slideshow
 
 幻灯片:
-  标题: 锦囊1：确定岗位，但不确定行业？
+  标题: 锦囊3：行业和岗位都不确定
   
   脚标: true
   
@@ -12,79 +12,34 @@ $schema: Slideshow
             可视宽度: 大
         - 文本:
             内容: |
-             ###一、确定岗位，但不确定行业               
+             ###三、行业和岗位都不确定             
             对齐: 居中
         - 换行:
 
 
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/20ZoHROhQWT1nl629dJGM.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/hnPrQstCiWTMMYQFZSZ5t.JPG
             尺寸: 7
             对齐: 居中
         - 换行:
+
+
+        - 文本:
+            内容: 当你在行业和岗位都不确定的情况下，等于是一张白纸，那么我们要先确定行业还是岗位？
+            对齐: 居左
+        - 换行: 
+
+        - 文本:
+            内容: 答案是**先确定行业**，因为行业的发展决定了你薪资的天花板。所以我们要先确定行业，再确定岗位。
+            对齐: 居左
+        - 换行: 
+
 
         - 文本:
             内容: |
-              ####1）步骤1：筛选行业
+              ####1）步骤1：分析自身
             对齐: 居左
         - 换行:
-
-        - 文本:
-            内容: 因为岗位已经确定，我们只需要解决**行业定位**即可。那么就按照L1的课程中关于分析行业的方法，筛选出发展好的行业，因为行业发展决定了你薪资的天花板👇
-            对齐: 居左
-        - 换行:            
-
-        - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/zgy74yhwn1sds5Urn5Grf.JPG
-            尺寸: 7
-            对齐: 居中
-        - 换行:
-
-        - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/Xt2Oro1D7Dwv6qcidu2pc.JPG
-            尺寸: 7
-            对齐: 居中
-        - 换行:
-
-    - 故事:     
-
-        - 文本:
-            内容: |
-              ####2）步骤2：判断是否为核心岗位
-            对齐: 居左
-        - 换行:
-
-        - 文本:
-            内容: 
-                  筛选出行业以后，再利用L2课程中分析岗位的方法，判断你确定的岗位，在你所筛选的行业里面，**是否属于核心岗位**。
-            对齐: 居左
-        - 换行:
-          
-
-        - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/1F1HbDDK_QUFV4LzHwyHA.JPG
-            尺寸: 7
-            对齐: 居中
-        - 换行:
-
-        - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/xgb46uwFDAk0UyN-NOrDa.JPG
-            尺寸: 7
-            对齐: 居中
-        - 换行:
-
-    - 故事:   
-
-        - 文本:
-            内容: |
-              ####3）步骤3：结合自身，确定最终定位
-            对齐: 居左
-        - 换行:
-
-        - 文本:
-            内容:                   
-                  最后，再结合对自身**性格/价值观/天赋、综合能力、知识技能**等的分析，确定最终的定位。
-            对齐: 居左
 
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/z7ru6ZXXZnOCkchAcuKrD.JPG
@@ -126,6 +81,61 @@ $schema: Slideshow
             尺寸: 7
             对齐: 居中
         - 换行:
+
+
+
+    - 故事:     
+
+        - 文本:
+            内容: |
+              ####2）步骤2：确定行业
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/zgy74yhwn1sds5Urn5Grf.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/Xt2Oro1D7Dwv6qcidu2pc.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+        
+
+
+
+
+    - 故事:   
+
+        - 文本:
+            内容: |
+              ####3）步骤3：确定岗位
+            对齐: 居左
+        - 换行:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
