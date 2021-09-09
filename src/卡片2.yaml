@@ -1,7 +1,7 @@
 $schema: Slideshow
 
 幻灯片:
-  标题: 锦囊1：确定岗位，但不确定行业？
+  标题: 锦囊2：确定行业，但不确定岗位
   
   脚标: true
   
@@ -12,13 +12,13 @@ $schema: Slideshow
             可视宽度: 大
         - 文本:
             内容: |
-             ###一、确定岗位，但不确定行业               
+             ###二、确定行业，但不确定岗位             
             对齐: 居中
         - 换行:
 
 
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/20ZoHROhQWT1nl629dJGM.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/dsa3TDxq-xkr0QWAh_lK1.JPG
             尺寸: 7
             对齐: 居中
         - 换行:
