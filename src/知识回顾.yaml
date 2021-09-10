@@ -115,19 +115,35 @@ $schema: Slideshow
             对齐: 居中
         - 换行:
 
+        - 文本:
+            内容: |
+              ####1）确定岗位，不确定行业
+            对齐: 居左
+        - 换行:
+
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/OSfYUFG2LZ7aX4YlegtC_.JPG
             尺寸: 6
             对齐: 居中
         - 换行:
 
- 
+        - 文本:
+            内容: |
+              ####2）确定行业，不确定岗位
+            对齐: 居左
+        - 换行:
+
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/0U0FlZumkDaEagSh858nG.JPG
             尺寸: 6
             对齐: 居中
         - 换行:
 
+        - 文本:
+            内容: |
+              ####3）行业和岗位都不确定
+            对齐: 居左
+        - 换行:
 
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/_LEvQfVKyo5I1E8bo99mU.JPG
