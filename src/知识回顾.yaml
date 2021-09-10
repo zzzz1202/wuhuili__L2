@@ -24,131 +24,32 @@ $schema: Slideshow
         - 文本:
             内容: 一般来说，只要你了解以下4个维度，就能基本判断一个岗位是否值得你从事了。                         
             对齐: 居左
-        - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/7Dj10JZ-akEHwq8_f0qdY.JPG
-            尺寸: 6
-            对齐: 居中
 
-
-    - 故事:
-        - 布局:
-            可视宽度: 大
-        - 文本:
-            内容: |
-              ###Part2 如何挖掘自身优势
-            对齐: 居中
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/BuHNIc6BBikfXbhVYsOfN.png
-            尺寸: 6
-            对齐: 居中
-        - 换行:
-        - 文本:
-            内容: 帮助我们分析自身的**冰山模型**包括2个部分，分别是”冰山之上“的**知识和技能**，以及”冰山之下“的**综合能力、性格/价值观和天赋**。
-            对齐: 居左
-        - 换行:
-        - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/maolng56XwhNh2i_yKdSq.JPG
-            尺寸: 6
-            对齐: 居中
-
-    - 故事:
-        - 布局:
-            可视宽度: 大
-        - 文本:
-            内容: |
-             ###性格/价值观/天赋
-            对齐: 居中
-        - 换行:
-        - 文本:
-            内容: |
-             ####1.如何分析性格特点？
-            对齐: 居左
-        - 换行:            
-        - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/ty-8bC50et17CIofa5Yw2.JPG
-            尺寸: 6
-            对齐: 居中
-        - 换行:
-        - 文本:
-            内容: |
-             ####2.如何分析价值观？
-            对齐: 居左
-        - 换行:
-        - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/6YTGvEU2bEAPWrD1Ui5xY.JPG
-            尺寸: 6
-            对齐: 居中
-        - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/scGsvNeSUXJuyNGdv5y72.jpg
-            尺寸: 6
-            对齐: 居中
-        - 换行:
-        - 文本:
-            内容: |
-             ####3.如何分析自身优势？
-            对齐: 居左
-        - 换行:
-        - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/5IxM0qlxb7dH80UgwdtrM.JPG
-            尺寸: 6
-            对齐: 居中
-        - 换行:
-          
-        - 文本:
-            内容: |
-              ####总结
-        - 换行:
-        - 文本:
-            内容: |
-              性格特点/价值观/天赋，能指导你喜欢做什么，不喜欢做什么，擅长做什么，**从而排除不适合自己的工作**。
-        - 换行:
-        - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/482j1Z0wINuika_11Gxfs.png
-            尺寸: 6
-            对齐: 居中
-
-    - 故事:
-        - 布局:
-            可视宽度: 大
-        - 文本:
-            内容: |
-              ###综合能力/知识技能
+            路径: https://static.cleword.cn/uploads/89ffb262/1F1HbDDK_QUFV4LzHwyHA.JPG
+            尺寸: 7
             对齐: 居中
         - 换行:
 
-        - 文本:
-            内容: |
-             ####1.十二大职场综合能力
-            对齐: 居左
-        - 换行:
+
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/51X95IOiiSZbuWiK9bqSW.JPG
-            尺寸: 6
+            路径: https://static.cleword.cn/uploads/89ffb262/Z2635y5Znd2zuH8K-31Xa.JPG
+            尺寸: 7
             对齐: 居中
         - 换行:
-        - 文本:
-            内容: |
-             ####2.如何提炼综合能力、知识/技能？
-            对齐: 居左
-        - 换行:
+
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/rityusDOGcGE1W35Z_sTs.JPG
-            尺寸: 6
+            路径: https://static.cleword.cn/uploads/89ffb262/EnfdMe9zT8LULvgZbhYTJ.JPG
+            尺寸: 7
             对齐: 居中
         - 换行:
-        - 文本:
-            内容: |
-              ####总结
-        - 换行:              
-        - 文本:
-            内容: |
-              综合能力、知识和技能：指导你如果转行或转岗，有哪些**可迁移的可能性**。
-            对齐: 居左
-        - 换行:
+
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/hTHoAxW7xBPKYVW2k1spg.JPG
-            尺寸: 6
+            路径: https://static.cleword.cn/uploads/89ffb262/xgb46uwFDAk0UyN-NOrDa.JPG
+            尺寸: 7
             对齐: 居中
+        - 换行:
+
 
 
     - 故事:
@@ -156,67 +57,60 @@ $schema: Slideshow
             可视宽度: 大
         - 文本:
             内容: |
-             ###Part3 如何筛选高薪行业
+              ###Part2 2大定位常见问题解析
             对齐: 居中
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/Yf1tQVJvyvoRJZAoB6TlS.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/9-AgWxjMVyfGqYHyIwm2B.JPG
             尺寸: 6
             对齐: 居中
         - 换行:
 
-        - 文本:
-            内容: |
-             ####1.6大行业判断标准
-            对齐: 居左           
-        - 换行:
-        - 文本:
-            内容: |
-                  判断一个行业是否值得进入，有6大判断标准，分别是——
-            对齐: 居左
-        - 换行:
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/C22E23SZ2nh_pDVvAmHt3.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/wtUbze__hfosQpy7mSzvF.JPG
+            尺寸: 6
+            对齐: 居中
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/4mHAd_OdvCpwId7zjhk-U.JPG
+            尺寸: 6
+            对齐: 居中
+
+
+
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ###Part3 职业定位的3种情况
+            对齐: 居中
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/rQbW5DKt-LtH8hGMP4FwF.JPG
             尺寸: 6
             对齐: 居中
         - 换行:
 
-        - 文本:
-            内容: |
-             ####2.判断行业发展前景
-            对齐: 居左               
-        - 换行:
-        - 文本:
-            内容: |                
-                 除此之外，**市场规模和增长率**这2大维度，也能帮助你进一步判断行业的发展前景。
-            对齐: 居左
-        - 换行:           
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/X7gioCl_8nGfmD_9lwlBC.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/OSfYUFG2LZ7aX4YlegtC_.JPG
             尺寸: 6
             对齐: 居中
         - 换行:
 
-        - 文本:
-            内容: |
-             ####3.如何了解行业信息
-            对齐: 居左               
-        - 换行:
-        - 文本:
-            内容: 1）16个常用的行业报告网站         
-            对齐: 居左
+ 
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/qPYNRjdABKt1fHVQ_qdfj.jpg
+            路径: https://static.cleword.cn/uploads/89ffb262/0U0FlZumkDaEagSh858nG.JPG
             尺寸: 6
             对齐: 居中
         - 换行:
 
-        - 文本:
-            内容: 2）了解行业信息的3个步骤
-            对齐: 居左
-        - 换行:
+
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/-o1pz9bgAkI-OnvWkG94Z.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/_LEvQfVKyo5I1E8bo99mU.JPG
             尺寸: 6
             对齐: 居中
+        - 换行:
+
+
 
     - 调用: 目录
