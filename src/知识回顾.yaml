@@ -103,7 +103,7 @@ $schema: Slideshow
         - 换行:
 
         - 文本:
-            内容: 当你了解这个之后，你会发现你在考虑转行或者转岗的时候，可能性就会大大提高。
+            内容: 当你了解这个之后，你会发现你在考虑转行或者转岗的时候，**可能性就会大大提高**。
             对齐: 居左
         - 换行:
 
@@ -115,7 +115,7 @@ $schema: Slideshow
              ###Part3 职业定位的3种情况
             对齐: 居中
         - 换行:
-          
+
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/rQbW5DKt-LtH8hGMP4FwF.JPG
             尺寸: 6
