@@ -24,6 +24,7 @@ $schema: Slideshow
         - 文本:
             内容: 一般来说，只要你了解以下**4个维度**，就能基本判断一个岗位是否值得你从事了。                         
             对齐: 居左
+        - 换行:            
 
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/1F1HbDDK_QUFV4LzHwyHA.JPG
@@ -73,17 +74,29 @@ $schema: Slideshow
             对齐: 居中
         - 换行:
 
+        - 文本:
+            内容: 首先，假如你结合自身、行业和岗位这三者的分析后，最终决定要**换行或换岗**，怎么选择？
+            对齐: 居左
+      
+
+
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/wtUbze__hfosQpy7mSzvF.JPG
             尺寸: 6
             对齐: 居中
+
+        - 文本:
+            内容: 其次，对于是否真的转换了行业和岗位，在职业规划或者职业转型上其实是更广义的。
+            对齐: 居左
 
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/4mHAd_OdvCpwId7zjhk-U.JPG
             尺寸: 6
             对齐: 居中
 
-
+        - 文本:
+            内容: 当你了解这个之后，你就会发现你在考虑转行或者转岗的时候，可能性就会大大提高。
+            对齐: 居左
 
 
     - 故事:
