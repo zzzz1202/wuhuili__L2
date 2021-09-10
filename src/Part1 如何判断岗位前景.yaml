@@ -149,6 +149,11 @@ $schema: Dialog
         地址: https://static.cleword.cn/uploads/89ffb262/4BvLOMDsCIqH1CNy_8xE9.JPG
 
     - 发言:
+        谁: 我
+        说:
+        - 可是，那我怎么了解岗位的这些信息呢？
+
+    - 发言:
         谁: 小哈哥
         说:
         - 接下来，我来逐一介绍了解岗位发展的4大维度的具体方法。
