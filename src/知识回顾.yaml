@@ -16,20 +16,16 @@ $schema: Slideshow
              ###Part1 如何判断岗位前景
             对齐: 居中
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/wSqe0WShk2eY37FegscGa.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/QPdJ3zrbfkZEBCFIsodfl.JPG
             尺寸: 6
             对齐: 居中
         - 换行:
 
         - 文本:
-            内容: 定位其实就是**定方向**。方向如果错了，越努力越尴尬。
-
-
-
-                  职业定位，由知己（了解**自身**）和知彼（了解**行业和岗位**）两部分组成。                          
+            内容: 一般来说，只要你了解以下4个维度，就能基本判断一个岗位是否值得你从事了。                         
             对齐: 居左
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/E6xo2lWDTC6hvFQb7srZP.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/7Dj10JZ-akEHwq8_f0qdY.JPG
             尺寸: 6
             对齐: 居中
 
